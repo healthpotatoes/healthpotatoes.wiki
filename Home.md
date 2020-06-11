@@ -5,9 +5,11 @@ You can find all documentation related to how this application works here. Insta
 ## Installation
 
 You can fork this project here on Github and then clone it to your local environment in order to make changes. Here is a nice explanation on how to accomplish this task:
+
 [Instructions for forking a project](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
 
 You will need to have installed React Native in order to work on this project. You can find great installation instructions for many environments in the React Native documentation here:
+
 [React Native environment setup](https://reactnative.dev/docs/environment-setup)
 
 Once you have forked and cloned the repo as well as made sure to have React Native installed, you should run:
@@ -42,6 +44,7 @@ Also note that in order to run the backend server you will need to cd into the b
 ### MongoDB
 
 We are using MongoDB for the backend. You will need to setup your own MongoDB database if you need a backend for your development tasks. You can easily setup a MongoDB account and database folowing these instructions:
+
 [MongoDB account and database setup](https://docs.atlas.mongodb.com/getting-started/)
 
 Once you have your MongoDB URI, you will need to create a `.env` file in the root or backend directory of your cloned project.
@@ -61,6 +64,7 @@ That configuration will allow the backend development server to connect with you
 ### Code Formatting
 
 We use prettier for auto-formatting of code. You will notice that it runs on every git commit thanks to pretty-quick and husky. You can read more about that here:
+
 [All about Prettier and precommit hooks](https://prettier.io/docs/en/precommit.html)
 
 If you want to have Prettier correct your code on file save, you can run `npm run prettier-watch` in a dedicated terminal and it will watch for changes.
