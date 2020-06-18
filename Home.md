@@ -77,7 +77,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 Once your request to work on a major change has been approved, feel free to code away. When your pull request is ready for review, we will take our time carefully going over the changes to make sure it is in line with the project goals agreed upon in the issue that was approved.
 
-Please make sure to update tests as appropriate for the changes you are making. If you are adding an entirely new feature, please be sure to include tests for coverage of that feature.
+Please make sure to update tests as appropriate for the changes you are making. If you are adding an entirely new feature, please be sure to include tests for coverage of that feature. For information about our testing setup, please see the [testing page](https://github.com/healthpotatoes/healthpotatoes/wiki/Testing).
 
 ## License
 
